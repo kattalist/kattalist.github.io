@@ -14,6 +14,11 @@
             "set_code": "SGP",
             "set_name": "Stirrings in Goldport",
             "formats": ""
+        },
+        {
+            "set_code": "SKY",
+            "set_name": "Red Sky At Morning",
+            "formats": ""
         }
     ]
 }

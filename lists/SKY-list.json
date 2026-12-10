@@ -1,0 +1,670 @@
+﻿[
+    {
+        "card_name": "CW01 Valecliff Puffin",
+        "number": 15,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "1"
+    },
+    {
+        "card_name": "Leiowen, Dead or Alive",
+        "number": 63,
+        "shape": "planeswalker",
+        "set": "SKY",
+        "rotated": false,
+        "position": "262"
+    },
+    {
+        "card_name": "UB10 Outfox",
+        "number": 124,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "109"
+    },
+    {
+        "card_name": "MR01 Elchon's Phoenix",
+        "number": 142,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "196"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW02 Imposing Pathwatch",
+        "number": 16,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "71"
+    },
+    {
+        "card_name": "RU01 Sparkmage's Sellsword",
+        "number": 67,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "151"
+    },
+    {
+        "card_name": "CB01 UB Citadel Lurker",
+        "number": 90,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "27"
+    },
+    {
+        "card_name": "RR01 Grisly Profiteer",
+        "number": 145,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "169"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW03 Seashimmer Nymph",
+        "number": 17,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "4"
+    },
+    {
+        "card_name": "CU01 UR Sly Savior",
+        "number": 52,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "14"
+    },
+    {
+        "card_name": "CB02 Flex",
+        "number": 91,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "28"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW04 Faceless Harbinger",
+        "number": 18,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "5"
+    },
+    {
+        "card_name": "CU02 Parapet Sentry",
+        "number": 53,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "15"
+    },
+    {
+        "card_name": "CB03 BG",
+        "number": 92,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "29"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW05 New Dawn Chronologist",
+        "number": 19,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "6"
+    },
+    {
+        "card_name": "CU03 Spectral Stowaway",
+        "number": 54,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "16"
+    },
+    {
+        "card_name": "CB04 BR",
+        "number": 93,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "30"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW06 Navy Rallier",
+        "number": 20,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "3"
+    },
+    {
+        "card_name": "CU04 GU/UR Chitin Collector",
+        "number": 55,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "17"
+    },
+    {
+        "card_name": "CB05 WB",
+        "number": 94,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "33"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW07 Cresting Humpback",
+        "number": 21,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "7"
+    },
+    {
+        "card_name": "CU05 WU/UR Gleamcurrent Augur",
+        "number": 56,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "18"
+    },
+    {
+        "card_name": "CB06 WB/UB",
+        "number": 95,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "32"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW08 Cyclone's Claim",
+        "number": 22,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "8"
+    },
+    {
+        "card_name": "CU06 UB/GU Skysurfer",
+        "number": 57,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "19"
+    },
+    {
+        "card_name": "CB07",
+        "number": 96,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "34"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW09 Seagaol Confinement",
+        "number": 23,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "9"
+    },
+    {
+        "card_name": "CU07 Entrance",
+        "number": 58,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "20"
+    },
+    {
+        "card_name": "CB08 Coven's Restitching",
+        "number": 97,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "35"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW10 Spar",
+        "number": 24,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "10"
+    },
+    {
+        "card_name": "CU08 Lyscera's Billow",
+        "number": 59,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "21"
+    },
+    {
+        "card_name": "CB09 Fell the Mighty",
+        "number": 98,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "41"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CW11 Duelist's Harness",
+        "number": 25,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "11"
+    },
+    {
+        "card_name": "CU09 Negate",
+        "number": 60,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "22"
+    },
+    {
+        "card_name": "CB10 Wicked Intentions",
+        "number": 99,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "36"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CU10 Trawl the Wreck",
+        "number": 61,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "23"
+    },
+    {
+        "card_name": "CB11",
+        "number": 100,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "37"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CU11 Intangibility",
+        "number": 62,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "24"
+    },
+    {
+        "card_name": "CB12 Deadly Dispute",
+        "number": 101,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "38"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CB13 Desiccate",
+        "number": 102,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "39"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    "a->gold",
+    {
+        "card_name": "MX01 Zaila, Far Fathoms' Voice",
+        "number": 207,
+        "shape": "planeswalker",
+        "set": "SKY",
+        "rotated": false,
+        "position": "0"
+    },
+    {
+        "card_name": "CX02 Treacherous Course",
+        "number": 239,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "13"
+    },
+    {
+        "card_name": "CX03 Bane of the Mire",
+        "number": 240,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "26"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "CX05 Stillwater Seer",
+        "number": 242,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "31"
+    },
+    {
+        "card_name": "CX01 Hammerback Tiderider",
+        "number": 238,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "12"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "UM01 Chief of Conscription",
+        "number": 227,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "212"
+    },
+    {
+        "card_name": "RM01 Wandering Shoal",
+        "number": 217,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "228"
+    },
+    {
+        "card_name": "RM01 Bilsbreth, Dread Captain",
+        "number": 216,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "229"
+    },
+    {
+        "card_name": "CX09 Intrepid Hero",
+        "number": 246,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "2"
+    },
+    {
+        "card_name": "CX10 Ravenous Ichthyid",
+        "number": 247,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "70"
+    },
+    {
+        "card_name": "CX06 Raucous Festivities",
+        "number": 243,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "40"
+    },
+    {
+        "card_name": "CX07 Arcane Impetus",
+        "number": 244,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "56"
+    },
+    {
+        "card_name": "CX08 Dread Gang Shamblers",
+        "number": 245,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "55"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "UX01 Uncharted Waters",
+        "number": 264,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "248"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Swamp",
+        "number": 267,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "263"
+    },
+    {
+        "card_name": "Island",
+        "number": 266,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "264"
+    },
+    {
+        "card_name": "Mountain",
+        "number": 268,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "265"
+    },
+    {
+        "card_name": "Forest",
+        "number": 269,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "266"
+    },
+    {
+        "card_name": "Plains",
+        "number": 265,
+        "shape": "normal",
+        "set": "SKY",
+        "rotated": false,
+        "position": "267"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    }
+]
