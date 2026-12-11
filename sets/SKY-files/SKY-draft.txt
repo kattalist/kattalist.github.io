@@ -1,0 +1,806 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "MX01 Zaila, Far Fathoms' Voice",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Legendary Planeswalker — Zaila",
+			"collector_number": "207",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/0.png"
+			}
+		},
+		{
+			"name": "CW01 Valecliff Puffin",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Bird",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/1.png"
+			}
+		},
+		{
+			"name": "CX09 Intrepid Hero",
+			"rarity": "common",
+			"mana_cost": "{1}{R/W}",
+			"type": "Creature — Azra Pirate",
+			"collector_number": "246",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/2.png"
+			}
+		},
+		{
+			"name": "CW06 Navy Rallier",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Artifact Creature — Construct Noble",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/3.png"
+			}
+		},
+		{
+			"name": "CW03 Seashimmer Nymph",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Merfolk",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/4.png"
+			}
+		},
+		{
+			"name": "CW04 Faceless Harbinger",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Enchantment Creature — Spirit",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/5.png"
+			}
+		},
+		{
+			"name": "CW05 New Dawn Chronologist",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Azra Advisor",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/6.png"
+			}
+		},
+		{
+			"name": "CW07 Cresting Humpback",
+			"rarity": "common",
+			"mana_cost": "{5}{W}",
+			"type": "Creature — Whale",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/7.png"
+			}
+		},
+		{
+			"name": "CW08 Cyclone's Claim",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Instant",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/8.png"
+			}
+		},
+		{
+			"name": "CW09 Seagaol Confinement",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Enchantment — Aura",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/9.png"
+			}
+		},
+		{
+			"name": "CW10 Spar",
+			"rarity": "common",
+			"mana_cost": "{W}",
+			"type": "Instant",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/10.png"
+			}
+		},
+		{
+			"name": "CW11 Duelist's Harness",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact — Equipment",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/11.png"
+			}
+		},
+		{
+			"name": "CX01 Hammerback Tiderider",
+			"rarity": "common",
+			"mana_cost": "{2}{W/U}",
+			"type": "Creature — Merfolk Scout",
+			"collector_number": "238",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/12.png"
+			}
+		},
+		{
+			"name": "CX02 Treacherous Course",
+			"rarity": "common",
+			"mana_cost": "{2}{U/B}",
+			"type": "Sorcery",
+			"collector_number": "239",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/13.png"
+			}
+		},
+		{
+			"name": "CU01 UR Sly Savior",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Human Pirate",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/14.png"
+			}
+		},
+		{
+			"name": "CU02 Parapet Sentry",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Artifact Creature — Gargoyle",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/15.png"
+			}
+		},
+		{
+			"name": "CU03 Spectral Stowaway",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment Creature — Spirit Pirate",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/16.png"
+			}
+		},
+		{
+			"name": "CU04 GU/UR Chitin Collector",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Artifact Creature — Lobster",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/17.png"
+			}
+		},
+		{
+			"name": "CU05 WU/UR Gleamcurrent Augur",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Creature — Merfolk Wizard",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/18.png"
+			}
+		},
+		{
+			"name": "CU06 UB/GU Skysurfer",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Dragon",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/19.png"
+			}
+		},
+		{
+			"name": "CU07 Entrance",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Sorcery",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/20.png"
+			}
+		},
+		{
+			"name": "CU08 Lyscera's Billow",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Instant",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/21.png"
+			}
+		},
+		{
+			"name": "CU09 Negate",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/22.png"
+			}
+		},
+		{
+			"name": "CU10 Trawl the Wreck",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Instant",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/23.png"
+			}
+		},
+		{
+			"name": "CU11 Intangibility",
+			"rarity": "common",
+			"mana_cost": "{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/24.png"
+			}
+		},
+		{
+			"name": "CX03 Bane of the Mire",
+			"rarity": "common",
+			"mana_cost": "{5}{B/R}",
+			"type": "Creature — Beast",
+			"collector_number": "240",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/26.png"
+			}
+		},
+		{
+			"name": "CB01 UB Citadel Lurker",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Bat",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/27.png"
+			}
+		},
+		{
+			"name": "CB02 Flex",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment Creature — Spirit",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/28.png"
+			}
+		},
+		{
+			"name": "CB03 BG",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Artifact Creature",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/29.png"
+			}
+		},
+		{
+			"name": "CB04 BR",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/30.png"
+			}
+		},
+		{
+			"name": "CX05 Stillwater Seer",
+			"rarity": "common",
+			"mana_cost": "{G/W}",
+			"type": "Creature — Merfolk Druid",
+			"collector_number": "242",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/31.png"
+			}
+		},
+		{
+			"name": "CB06 WB/UB",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/32.png"
+			}
+		},
+		{
+			"name": "CB05 WB",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/33.png"
+			}
+		},
+		{
+			"name": "CB07",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/34.png"
+			}
+		},
+		{
+			"name": "CB08 Coven's Restitching",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Sorcery",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/35.png"
+			}
+		},
+		{
+			"name": "CB10 Wicked Intentions",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment",
+			"collector_number": "99",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/36.png"
+			}
+		},
+		{
+			"name": "CB11",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Artifact — Equipment",
+			"collector_number": "100",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/37.png"
+			}
+		},
+		{
+			"name": "CB12 Deadly Dispute",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Instant",
+			"collector_number": "101",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/38.png"
+			}
+		},
+		{
+			"name": "CB13 Desiccate",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Instant",
+			"collector_number": "102",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/39.png"
+			}
+		},
+		{
+			"name": "CX06 Raucous Festivities",
+			"rarity": "common",
+			"mana_cost": "{4}{W/B}",
+			"type": "Sorcery",
+			"collector_number": "243",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/40.png"
+			}
+		},
+		{
+			"name": "CB09 Fell the Mighty",
+			"rarity": "common",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Instant",
+			"collector_number": "98",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/41.png"
+			}
+		},
+		{
+			"name": "CX08 Dread Gang Shamblers",
+			"rarity": "common",
+			"mana_cost": "{1}{B/G}",
+			"type": "Creature — Zombie Pirate",
+			"collector_number": "245",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/55.png"
+			}
+		},
+		{
+			"name": "CX07 Arcane Impetus",
+			"rarity": "common",
+			"mana_cost": "{U/R}",
+			"type": "Instant",
+			"collector_number": "244",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/56.png"
+			}
+		},
+		{
+			"name": "CX10 Ravenous Ichthyid",
+			"rarity": "common",
+			"mana_cost": "{4}{G/U}{G/U}",
+			"type": "Creature — Serpent",
+			"collector_number": "247",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/70.png"
+			}
+		},
+		{
+			"name": "CW02 Imposing Pathwatch",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact Creature — Golem",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/71.png"
+			}
+		},
+		{
+			"name": "UB10 Outfox",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Instant",
+			"collector_number": "124",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/109.png"
+			}
+		},
+		{
+			"name": "RU01 Sparkmage's Sellsword",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Merfolk Mercenary",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/151.png"
+			}
+		},
+		{
+			"name": "RR01 Grisly Profiteer",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Pirate",
+			"collector_number": "145",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/169.png"
+			}
+		},
+		{
+			"name": "MR01 Elchon's Phoenix",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Creature — Phoenix",
+			"collector_number": "142",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/196.png"
+			}
+		},
+		{
+			"name": "UM01 Chief of Conscription",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{B}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "227",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/212.png"
+			}
+		},
+		{
+			"name": "RM01 Wandering Shoal",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{R}",
+			"type": "Creature — Elemental",
+			"collector_number": "217",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/228.png"
+			}
+		},
+		{
+			"name": "RM01 Bilsbreth, Dread Captain",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{G}",
+			"type": "Legendary Creature — Zombie Pirate",
+			"collector_number": "216",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/229.png"
+			}
+		},
+		{
+			"name": "UX01 Uncharted Waters",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "264",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/248.png"
+			}
+		},
+		{
+			"name": "Leiowen, Dead or Alive",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Legendary Planeswalker — Leiowen",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/262.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "267",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/263.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "266",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/264.png"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "268",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/265.png"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "269",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/266.png"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "265",
+			"image_uris": {
+				"en": "https://kattalist.github.io/sets/SKY-files/img/267.png"
+			}
+		}
+	]
+
+[rare(1)]
+	1 MX01 Zaila, Far Fathoms' Voice
+	2 RU01 Sparkmage's Sellsword
+	2 RR01 Grisly Profiteer
+	1 MR01 Elchon's Phoenix
+	2 RM01 Wandering Shoal
+	2 RM01 Bilsbreth, Dread Captain
+	1 Leiowen, Dead or Alive
+[uncommon(3)]
+	4 UB10 Outfox
+	4 UM01 Chief of Conscription
+	4 UX01 Uncharted Waters
+[common(6)]
+	8 CW01 Valecliff Puffin
+	8 CX09 Intrepid Hero
+	8 CW06 Navy Rallier
+	8 CW03 Seashimmer Nymph
+	8 CW04 Faceless Harbinger
+	8 CW05 New Dawn Chronologist
+	8 CW07 Cresting Humpback
+	8 CW08 Cyclone's Claim
+	8 CW09 Seagaol Confinement
+	8 CW10 Spar
+	8 CW11 Duelist's Harness
+	8 CX01 Hammerback Tiderider
+	8 CX02 Treacherous Course
+	8 CU01 UR Sly Savior
+	8 CU02 Parapet Sentry
+	8 CU03 Spectral Stowaway
+	8 CU04 GU/UR Chitin Collector
+	8 CU05 WU/UR Gleamcurrent Augur
+	8 CU06 UB/GU Skysurfer
+	8 CU07 Entrance
+	8 CU08 Lyscera's Billow
+	8 CU09 Negate
+	8 CU10 Trawl the Wreck
+	8 CU11 Intangibility
+	8 CX03 Bane of the Mire
+	8 CB01 UB Citadel Lurker
+	8 CB02 Flex
+	8 CB03 BG
+	8 CB04 BR
+	8 CX05 Stillwater Seer
+	8 CB06 WB/UB
+	8 CB05 WB
+	8 CB07
+	8 CB08 Coven's Restitching
+	8 CB10 Wicked Intentions
+	8 CB11
+	8 CB12 Deadly Dispute
+	8 CB13 Desiccate
+	8 CX06 Raucous Festivities
+	8 CB09 Fell the Mighty
+	8 CX08 Dread Gang Shamblers
+	8 CX07 Arcane Impetus
+	8 CX10 Ravenous Ichthyid
+	8 CW02 Imposing Pathwatch
+[common | masterpiece(1)]
+	8 CW01 Valecliff Puffin
+	8 CX09 Intrepid Hero
+	8 CW06 Navy Rallier
+	8 CW03 Seashimmer Nymph
+	8 CW04 Faceless Harbinger
+	8 CW05 New Dawn Chronologist
+	8 CW07 Cresting Humpback
+	8 CW08 Cyclone's Claim
+	8 CW09 Seagaol Confinement
+	8 CW10 Spar
+	8 CW11 Duelist's Harness
+	8 CX01 Hammerback Tiderider
+	8 CX02 Treacherous Course
+	8 CU01 UR Sly Savior
+	8 CU02 Parapet Sentry
+	8 CU03 Spectral Stowaway
+	8 CU04 GU/UR Chitin Collector
+	8 CU05 WU/UR Gleamcurrent Augur
+	8 CU06 UB/GU Skysurfer
+	8 CU07 Entrance
+	8 CU08 Lyscera's Billow
+	8 CU09 Negate
+	8 CU10 Trawl the Wreck
+	8 CU11 Intangibility
+	8 CX03 Bane of the Mire
+	8 CB01 UB Citadel Lurker
+	8 CB02 Flex
+	8 CB03 BG
+	8 CB04 BR
+	8 CX05 Stillwater Seer
+	8 CB06 WB/UB
+	8 CB05 WB
+	8 CB07
+	8 CB08 Coven's Restitching
+	8 CB10 Wicked Intentions
+	8 CB11
+	8 CB12 Deadly Dispute
+	8 CB13 Desiccate
+	8 CX06 Raucous Festivities
+	8 CB09 Fell the Mighty
+	8 CX08 Dread Gang Shamblers
+	8 CX07 Arcane Impetus
+	8 CX10 Ravenous Ichthyid
+	8 CW02 Imposing Pathwatch
+[foil(1)]
+	1 MX01 Zaila, Far Fathoms' Voice
+	12 CW01 Valecliff Puffin
+	12 CX09 Intrepid Hero
+	12 CW06 Navy Rallier
+	12 CW03 Seashimmer Nymph
+	12 CW04 Faceless Harbinger
+	12 CW05 New Dawn Chronologist
+	12 CW07 Cresting Humpback
+	12 CW08 Cyclone's Claim
+	12 CW09 Seagaol Confinement
+	12 CW10 Spar
+	12 CW11 Duelist's Harness
+	12 CX01 Hammerback Tiderider
+	12 CX02 Treacherous Course
+	12 CU01 UR Sly Savior
+	12 CU02 Parapet Sentry
+	12 CU03 Spectral Stowaway
+	12 CU04 GU/UR Chitin Collector
+	12 CU05 WU/UR Gleamcurrent Augur
+	12 CU06 UB/GU Skysurfer
+	12 CU07 Entrance
+	12 CU08 Lyscera's Billow
+	12 CU09 Negate
+	12 CU10 Trawl the Wreck
+	12 CU11 Intangibility
+	12 CX03 Bane of the Mire
+	12 CB01 UB Citadel Lurker
+	12 CB02 Flex
+	12 CB03 BG
+	12 CB04 BR
+	12 CX05 Stillwater Seer
+	12 CB06 WB/UB
+	12 CB05 WB
+	12 CB07
+	12 CB08 Coven's Restitching
+	12 CB10 Wicked Intentions
+	12 CB11
+	12 CB12 Deadly Dispute
+	12 CB13 Desiccate
+	12 CX06 Raucous Festivities
+	12 CB09 Fell the Mighty
+	12 CX08 Dread Gang Shamblers
+	12 CX07 Arcane Impetus
+	12 CX10 Ravenous Ichthyid
+	12 CW02 Imposing Pathwatch
+	6 UB10 Outfox
+	2 RU01 Sparkmage's Sellsword
+	2 RR01 Grisly Profiteer
+	1 MR01 Elchon's Phoenix
+	6 UM01 Chief of Conscription
+	2 RM01 Wandering Shoal
+	2 RM01 Bilsbreth, Dread Captain
+	6 UX01 Uncharted Waters
+	1 Leiowen, Dead or Alive
+[wildcard(1)]
+	4 MX01 Zaila, Far Fathoms' Voice
+	6 CW01 Valecliff Puffin
+	6 CX09 Intrepid Hero
+	6 CW06 Navy Rallier
+	6 CW03 Seashimmer Nymph
+	6 CW04 Faceless Harbinger
+	6 CW05 New Dawn Chronologist
+	6 CW07 Cresting Humpback
+	6 CW08 Cyclone's Claim
+	6 CW09 Seagaol Confinement
+	6 CW10 Spar
+	6 CW11 Duelist's Harness
+	6 CX01 Hammerback Tiderider
+	6 CX02 Treacherous Course
+	6 CU01 UR Sly Savior
+	6 CU02 Parapet Sentry
+	6 CU03 Spectral Stowaway
+	6 CU04 GU/UR Chitin Collector
+	6 CU05 WU/UR Gleamcurrent Augur
+	6 CU06 UB/GU Skysurfer
+	6 CU07 Entrance
+	6 CU08 Lyscera's Billow
+	6 CU09 Negate
+	6 CU10 Trawl the Wreck
+	6 CU11 Intangibility
+	6 CX03 Bane of the Mire
+	6 CB01 UB Citadel Lurker
+	6 CB02 Flex
+	6 CB03 BG
+	6 CB04 BR
+	6 CX05 Stillwater Seer
+	6 CB06 WB/UB
+	6 CB05 WB
+	6 CB07
+	6 CB08 Coven's Restitching
+	6 CB10 Wicked Intentions
+	6 CB11
+	6 CB12 Deadly Dispute
+	6 CB13 Desiccate
+	6 CX06 Raucous Festivities
+	6 CB09 Fell the Mighty
+	6 CX08 Dread Gang Shamblers
+	6 CX07 Arcane Impetus
+	6 CX10 Ravenous Ichthyid
+	6 CW02 Imposing Pathwatch
+	15 UB10 Outfox
+	7 RU01 Sparkmage's Sellsword
+	7 RR01 Grisly Profiteer
+	4 MR01 Elchon's Phoenix
+	15 UM01 Chief of Conscription
+	7 RM01 Wandering Shoal
+	7 RM01 Bilsbreth, Dread Captain
+	15 UX01 Uncharted Waters
+	4 Leiowen, Dead or Alive

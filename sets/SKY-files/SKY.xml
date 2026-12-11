@@ -1,0 +1,1046 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>SKY</name>
+			<longname>Red Sky At Morning</longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-10</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>MX01 Zaila, Far Fathoms&apos; Voice</name>
+			<text>Whenever Zaila or another planeswalker you control enters, create a token that&apos;s a copy of it, except it isn&apos;t legendary and has one loyalty counter on it.
+[+1]: Draw a card for each planeswalker you control, then discard a card.
+[-3]: Exile target nonland permanent.
+[-5]: You get an emblem with &quot;Planeswalkers you control are 4/4 Eldrazi creatures in addition to their other types.&quot;</text>
+			<set rarity="mythic" picurl="https://kattalist.github.io/sets/SKY-files/img/0.png" num="207">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Zaila</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2WU</manacost>
+				<cmc>4</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<loyalty>4</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CW01 Valecliff Puffin</name>
+			<text>Flying
+{3}{W}: Put a +1/+1 counter on this creature. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/1.png" num="15">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bird</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CX09 Intrepid Hero</name>
+			<text>Whenever you cast your second spell each turn, this creature gains first strike until end of turn.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/2.png" num="246">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Azra Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>1R/W</manacost>
+				<cmc>2</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW06 Navy Rallier</name>
+			<text>Vigilance
+Whenever you cast your second spell each turn, target creature gets +1/+1 and gains vigilance until end of turn.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/3.png" num="20">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW03 Seashimmer Nymph</name>
+			<text>Whenever you activate a nonmana ability, you gain 1 life.
+{1}{W}, {T}: Tap target creature.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/4.png" num="17">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW04 Faceless Harbinger</name>
+			<text>Set sail! (As you cast this or another spell, open your logbook if you haven&apos;t, then log one of its unlogged card types. You&apos;ve seen the world at four.)
+As long as you&apos;ve seen the world, this creature has flying.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/5.png" num="18">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>2W</manacost>
+				<cmc>3</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW05 New Dawn Chronologist</name>
+			<text>When this creature enters, draw a card, then discard a card unless you control a legendary permanent.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/6.png" num="19">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Azra Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>3W</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW07 Cresting Humpback</name>
+			<text>Flying
+When this creature enters, swell. (Put a +1/+1 counter on a creature you control, or remove one from a creature you control to create a 1/1 blue Elemental creature token with flying.)
+Plainscycling {2} ({2}, Discard this card: Search your library for a Plains card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/7.png" num="21">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Whale</type>
+				<maintype>Creature</maintype>
+				<manacost>5W</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW08 Cyclone&apos;s Claim</name>
+			<text>This spell costs {3} less to cast if it targets a tapped creature or if you&apos;ve cast another spell this turn.
+Destroy target creature.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/8.png" num="22">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>4W</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CW09 Seagaol Confinement</name>
+			<text>Enchant creature or planeswalker
+Enchanted permanent can&apos;t attack or block, and its activated abilities can&apos;t be activated.
+{4}{W}, Sacrifice this Aura: Exile enchanted permanent.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/9.png" num="23">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CW10 Spar</name>
+			<text>Choose one —
+• Spar deals 2 damage to target attacking, blocking, or tapped creature.
+• Swell. (Put a +1/+1 counter on a creature you control, or remove one from a creature you control to create a 1/1 blue Elemental creature token with flying.)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/10.png" num="24">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CW11 Duelist&apos;s Harness</name>
+			<text>Flash
+When this Equipment enters, attach it to target creature you control. Untap that creature. It gains flying until end of turn.
+Equipped creature gets +1/+3.
+Equip {2} ({2}: Attach to target creature you control. Equip only as a sorcery.)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/11.png" num="25">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CX01 Hammerback Tiderider</name>
+			<text>Vigilance
+When this creature enters, swell. (Put a +1/+1 counter on a creature you control, or remove one from a creature you control to create a 1/1 blue Elemental creature token with flying.)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/12.png" num="238">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Scout</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CX02 Treacherous Course</name>
+			<text>Scry 2, then draw two cards. You lose 2 life unless an opponent lost life this turn.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/13.png" num="239">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2U/B</manacost>
+				<cmc>3</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CU01 UR Sly Savior</name>
+			<text>Flash
+When this creature enters, you may tap it. When you do, target creature gets +1/+1 and gains hexproof until end of turn.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/14.png" num="52">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU02 Parapet Sentry</name>
+			<text>Defender, vigilance
+As long as this creature has a counter on it, it can attack as though it didn&apos;t have defender.
+{1}{U}: This creature loses defender until end of turn.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/15.png" num="53">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Gargoyle</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU03 Spectral Stowaway</name>
+			<text>Set sail! (As you cast this or another spell, open your logbook if you haven&apos;t, then log one of its unlogged card types. You&apos;ve seen the world at four.)
+This creature can&apos;t be blocked as long as you&apos;ve seen the world.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/16.png" num="54">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU04 GU/UR Chitin Collector</name>
+			<text>When this creature enters, look at the top four cards of your library. You may reveal an instant, sorcery, or legendary card from among them and put it into your hand. Put the rest on the bottom of your library in a random order.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/17.png" num="55">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Lobster</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU05 WU/UR Gleamcurrent Augur</name>
+			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+When this creature enters, swell. (Put a +1/+1 counter on a creature you control, or remove one from a creature you control to create a 1/1 blue Elemental creature token with flying.)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/18.png" num="56">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU06 UB/GU Skysurfer</name>
+			<text>Flying
+When this creature enters, choose one —
+• Scry 2.
+• Put two loyalty counters on target planeswalker you control.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/19.png" num="57">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>4U</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CU07 Entrance</name>
+			<text>Tap target creature. Put two stun counters on it.
+Roar {4}{U} (Whenever you attack, you may exile this card from your graveyard to cast a copy for its roar cost reduced by {X}, where X is the greatest power among attacking creatures.)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/20.png" num="58">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CU08 Lyscera&apos;s Billow</name>
+			<text>Counter up to one target spell unless its controller pays {3}.
+Swell. (Put a +1/+1 counter on a creature you control, or remove one from a creature you control to create a 1/1 blue Elemental creature token with flying.)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/21.png" num="59">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CU09 Negate</name>
+			<text>Counter target noncreature spell.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/22.png" num="60">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CU10 Trawl the Wreck</name>
+			<text>Draw a card.
+Roar {3}{U} (Whenever you attack, you may exile this card from your graveyard to cast a copy for its roar cost reduced by {X}, where X is the greatest power among attacking creatures.)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/23.png" num="61">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CU11 Intangibility</name>
+			<text>Enchant creature
+Enchanted creature loses all abilities and is a Spirit creature with base power and toughness 1/1 in addition to its other types.
+Enchanted creature can&apos;t block and can&apos;t be blocked.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/24.png" num="62">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CX03 Bane of the Mire</name>
+			<text>Menace
+When this creature enters, discard a card, then draw a card.
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/26.png" num="240">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Beast</type>
+				<maintype>Creature</maintype>
+				<manacost>5B/R</manacost>
+				<cmc>6</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB01 UB Citadel Lurker</name>
+			<text>Flying, lifelink
+When this creature enters, scry 1.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/27.png" num="90">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Bat</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB02 Flex</name>
+			<text>Set sail! (As you cast this or another spell, open your logbook if you haven&apos;t, then log one of its unlogged card types. You&apos;ve seen the world at four.)
+{1}{B}, Exile this card from your graveyard: You draw a card and lose 1 life. Activate only if you&apos;ve seen the world.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/28.png" num="91">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit</type>
+				<maintype>Creature</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB03 BG</name>
+			<text>{2}, Sacrifice an artifact or another creature: Put a +1/+1 counter on this creature.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/29.png" num="92">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB04 BR</name>
+			<text>Deathtouch
+When this creature enters, mill three cards.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/30.png" num="93">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CX05 Stillwater Seer</name>
+			<text>{2}, Sacrifice this creature: Choose one —
+• Destroy target artifact or enchantment.
+• Draw a card. You gain 2 life.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/31.png" num="242">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>G/W</manacost>
+				<cmc>1</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB06 WB/UB</name>
+			<text>When this creature enters, create a 1/1 blue Bird creature token with flying.
+This creature has menace as long as you control a non-Bird token.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/32.png" num="95">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB05 WB</name>
+			<text>Flash
+When this creature enters, choose one. If you control a non-Treasure token, you may choose both instead.
+• Destroy target creature that was dealt damage this turn.
+• Create a tapped Treasure token.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/33.png" num="94">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB07</name>
+			<text>Whenever this creature attacks, it gets +2/+1 until end of turn if an artifact or creature you control died this turn.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/34.png" num="96">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CB08 Coven&apos;s Restitching</name>
+			<text>Return target creature card from your graveyard to your hand.
+Roar {3}{B} (Whenever you attack, you may exile this card from your graveyard to cast a copy for its roar cost reduced by {X}, where X is the greatest power among attacking creatures.)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/35.png" num="97">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CB10 Wicked Intentions</name>
+			<text>When this enchantment enters, target opponent reveals their hand. You choose a nonland card from it. That player discards that card.
+{1}{B}, Sacrifice this enchantment: Scry 2.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/36.png" num="99">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CB11</name>
+			<text>Flash
+When this Equipment enters, attach it to target creature you control. That creature gains deathtouch and lifelink until end of turn.
+Equipped creature gets +1/+0.
+Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/37.png" num="100">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Equipment</type>
+				<maintype>Artifact</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>CB12 Deadly Dispute</name>
+			<text>As an additional cost to cast this spell, sacrifice an artifact or creature.
+Draw two cards and create a Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/38.png" num="101">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CB13 Desiccate</name>
+			<text>Choose one —
+• Remove up to two counters from target permanent.
+• Target creature gets -2/-2 until end of turn.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/39.png" num="102">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>B</manacost>
+				<cmc>1</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CX06 Raucous Festivities</name>
+			<text>Create three 2/1 red Pirate creature tokens. If you control a non-Pirate token, you gain 3 life.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/40.png" num="243">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>4W/B</manacost>
+				<cmc>5</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CB09 Fell the Mighty</name>
+			<text>Destroy target creature or planeswalker.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/41.png" num="98">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CX08 Dread Gang Shamblers</name>
+			<text>When this creature dies, create a Treasure token.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/55.png" num="245">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Zombie Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>1B/G</manacost>
+				<cmc>2</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CX07 Arcane Impetus</name>
+			<text>Target creature has base power and toughness 4/4 until end of turn.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/56.png" num="244">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>U/R</manacost>
+				<cmc>1</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>CX10 Ravenous Ichthyid</name>
+			<text>Vigilance
+Whenever this creature becomes the target of a spell or ability an opponent controls, draw a card.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/70.png" num="247">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Serpent</type>
+				<maintype>Creature</maintype>
+				<manacost>4G/UG/U</manacost>
+				<cmc>6</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>CW02 Imposing Pathwatch</name>
+			<text>This creature enters with a +1/+1 counter on it.
+{3}{W}, Remove a +1/+1 counter from this creature: Create a 3/3 colorless Golem artifact creature token. Activate only as a sorcery.</text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/71.png" num="16">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Golem</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UB10 Outfox</name>
+			<text>Destroy target creature without an activated ability.</text>
+			<set rarity="uncommon" picurl="https://kattalist.github.io/sets/SKY-files/img/109.png" num="124">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1B</manacost>
+				<cmc>2</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>RU01 Sparkmage&apos;s Sellsword</name>
+			<text>This creature is an agent of each planeswalker you control (even if that planeswalker has another agent or can&apos;t sponsor).
+Whenever an agent of a planeswalker you control deals combat damage to a noncreature, put that many loyalty counters on that planeswalker.</text>
+			<set rarity="rare" picurl="https://kattalist.github.io/sets/SKY-files/img/151.png" num="67">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RR01 Grisly Profiteer</name>
+			<text>Menace
+Whenever this creature attacks, exile the top card of your library. You may play it this turn. Spend only mana from nonland sources to cast spells this way.</text>
+			<set rarity="rare" picurl="https://kattalist.github.io/sets/SKY-files/img/169.png" num="145">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>MR01 Elchon&apos;s Phoenix</name>
+			<text>Flying, haste
+Roar {4}{R}{R}. You may have tokens created this way enter tapped and attacking. (Whenever you attack, you may exile this card from your graveyard to cast a copy for its roar cost reduced by {X}, where X is the greatest power among attacking creatures.)</text>
+			<set rarity="mythic" picurl="https://kattalist.github.io/sets/SKY-files/img/196.png" num="142">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Phoenix</type>
+				<maintype>Creature</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UM01 Chief of Conscription</name>
+			<text>When this creature enters, create two 1/1 white Soldier creature tokens.
+{W}{B}, Sacrifice two tokens with different names: Draw two cards.</text>
+			<set rarity="uncommon" picurl="https://kattalist.github.io/sets/SKY-files/img/212.png" num="227">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>2WB</manacost>
+				<cmc>4</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RM01 Wandering Shoal</name>
+			<text>Elementals you control have haste.
+At the beginning of combat on your turn, swell. (Put a +1/+1 counter on a creature you control, or remove one from a creature you control to create a 1/1 blue Elemental creature token with flying.)</text>
+			<set rarity="rare" picurl="https://kattalist.github.io/sets/SKY-files/img/228.png" num="217">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental</type>
+				<maintype>Creature</maintype>
+				<manacost>1UR</manacost>
+				<cmc>3</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>RM01 Bilsbreth, Dread Captain</name>
+			<text>Set sail! (As you cast this or another spell, open your logbook if you haven&apos;t, then log one of its unlogged card types. You&apos;ve seen the world at four.)
+Whenever Bilsbreth or another creature you control dies, if it isn&apos;t a token, create a 1/1 black Zombie creature token. If you&apos;ve seen the world, create a token that&apos;s a copy of that creature instead.</text>
+			<set rarity="rare" picurl="https://kattalist.github.io/sets/SKY-files/img/229.png" num="216">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Zombie Pirate</type>
+				<maintype>Creature</maintype>
+				<manacost>1BG</manacost>
+				<cmc>3</cmc>
+				<colors>BG</colors>
+				<coloridentity>BG</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>UX01 Uncharted Waters</name>
+			<text>Set sail! (As you cast a spell, open your logbook if you haven&apos;t, then log one of its unlogged card types. You&apos;ve seen the world at four.)
+{T}: Add {C}.
+{T}: Add one mana of any color. Spend this mana only to cast a spell of an unlogged card type.</text>
+			<set rarity="uncommon" picurl="https://kattalist.github.io/sets/SKY-files/img/248.png" num="264">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Land</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Leiowen, Dead or Alive</name>
+			<text>Sponsor a 3/2 blue Rogue with flying (As Leiowen enters, create it. It&apos;s her agent. She can pick an entering creature as her new agent once she doesn&apos;t have one.)
+[+1]: Until your next turn, up to one target creature becomes a copy of an agent of Leiowen, except it can&apos;t block.
+[-3]: Create a Coastal Piracy token. (It&apos;s a {2}{U}{U} enchantment with &quot;Whenever a creature you control deals combat damage to a player, draw a card.&quot;)</text>
+			<set rarity="mythic" picurl="https://kattalist.github.io/sets/SKY-files/img/262.png" num="63">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Leiowen</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<loyalty>4</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Swamp</name>
+			<text></text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/263.png" num="267">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Swamp</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>B</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Island</name>
+			<text></text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/264.png" num="266">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Island</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Mountain</name>
+			<text></text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/265.png" num="268">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Mountain</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Forest</name>
+			<text></text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/266.png" num="269">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Forest</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+		<card>
+			<name>Plains</name>
+			<text></text>
+			<set rarity="common" picurl="https://kattalist.github.io/sets/SKY-files/img/267.png" num="265">SKY</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Basic Land — Plains</type>
+				<maintype>Land</maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>0</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>
